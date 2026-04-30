@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/uploads/
+backups/*.db.gz
+backups/*.db
+.venv/
+venv/
